@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100d24;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.navbar h2 span {
+    color: #a78bfa;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.login-btn, .start-btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #8b5cf6;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: radial-gradient(circle at 80% 40%, #49318b, #100d24 60%);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #c4b5fd;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #a78bfa;
+}
+
+.description {
+    color: #c4c0d5;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.start-btn {
+    font-size: 16px;
+}
+
+.interview {
+    display: none;
+    padding: 60px 20px;
+    background: #17112f;
+}
+
+.interview-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: #211a40;
+    border-radius: 16px;
+}
+
+.interview-card h2 {
+    margin-bottom: 12px;
+}
+
+.interview-card label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.interview-card select,
+.answer-area input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #65558e;
+    border-radius: 8px;
+    background: #100d24;
+    color: white;
+}
+
+.interview-card select {
+    margin-bottom: 10px;
+}
+
+.interview-card .start-btn {
+    margin-top: 20px;
+}
+
+.chat-area {
+    display: none;
+    margin-top: 25px;
+}
+
+#messages {
+    max-height: 350px;
+    overflow-y: auto;
+    line-height: 1.7;
+}
+
+#messages p {
+    padding: 14px;
+    margin: 12px 0;
+    background: #34265d;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.answer-area {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.answer-area button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #8b5cf6;
+    color: white;
+    cursor: pointer;
+}
+
+#status {
+    margin-top: 15px;
+    color: #c4b5fd;
+}

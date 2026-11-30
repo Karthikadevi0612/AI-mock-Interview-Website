@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliPrep AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>IntelliPrep <span>AI</span></h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="#interview">Interview</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tag">YOUR AI POWERED INTERVIEW PARTNER</p>
+            <h1>Practice Smarter.<br><span>Interview Better.</span></h1>
+            <p class="description">
+                Prepare for your dream job with AI-powered mock interviews.
+                Improve your skills and build confidence.
+            </p>
+            <button class="start-btn" id="startBtn">
+                Start Your Interview →
+            </button>
+        </div>
+    </section>
+
+    <section class="interview" id="interview">
+        <div class="interview-card">
+            <h2>Set Up Your Interview</h2>
+            <p>Choose your domain and experience level.</p>
+
+            <label for="domain">Interview Domain</label>
+            <select id="domain">
+                <option>Python</option>
+                <option>Java</option>
+                <option>Web Development</option>
+                <option>SQL</option>
+                <option>Data Structures</option>
+            </select>
+
+            <label for="level">Experience Level</label>
+            <select id="level">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+
+            <button class="start-btn" id="beginBtn">
+                Begin Interview
+            </button>
+
+            <div id="chatArea" class="chat-area">
+                <div id="messages"></div>
+
+                <div class="answer-area">
+                    <input
+                        type="text"
+                        id="answerInput"
+                        placeholder="Type your answer here..."
+                    >
+                    <button id="sendBtn">Send</button>
+                </div>
+            </div>
+
+            <p id="status"></p>
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
